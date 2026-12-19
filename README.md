@@ -2,6 +2,16 @@
 
 Ứng dụng quản lý tài chính cá nhân có tích hợp chatbot AI (FastAPI + ReactJS + SQL Server).
 
+- **Role**: Team Lead (`TristanDao`) · **Contributor**: `dathq12`
+
+---
+
+## 🖼️ Giao diện ứng dụng (UI Preview)
+
+| Dashboard | AI Chatbot | Login |
+|---|---|---|
+| ![Dashboard](docs/images/ui_dashboard.png) | ![Chatbot](docs/images/ui_chatbot.png) | ![Login](docs/images/ui_login.png) |
+
 ---
 
 ## 🔹 1. TỔNG QUAN DỰ ÁN
